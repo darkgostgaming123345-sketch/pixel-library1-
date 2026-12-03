@@ -1,0 +1,156 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-led-blue: #1A75FF;
+  --color-led-red: #FF1E2D;
+  --color-led-green: #00E640;
+  --color-led-white: #FFFFFF;
+  --color-led-cyan: #00E5FF;
+  --color-led-orange: #FF7A2F;
+  --color-led-purple: #A855F7;
+  --color-led-off: #161A28;
+  --color-led-off-border: #3D2630;
+  --color-success: #00E640;
+  --color-warning: #FF7A2F;
+
+  --color-dark-primary: #B0C6FF;
+  --color-dark-on-primary: #002D6E;
+  --color-dark-primary-container: #1A75FF;
+  --color-dark-on-primary-container: #111111;
+  --color-dark-secondary: #00E5FF;
+  --color-dark-on-secondary: #00363D;
+  --color-dark-secondary-container: #004F58;
+  --color-dark-on-secondary-container: #9CF0FF;
+  --color-dark-tertiary: #DDB7FF;
+  --color-dark-on-tertiary: #490080;
+  --color-dark-tertiary-container: #A855F7;
+  --color-dark-on-tertiary-container: #171717;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #080910;
+  --color-dark-on-background: #E3E1EC;
+  --color-dark-surface: #080910;
+  --color-dark-surface-dim: #06070C;
+  --color-dark-surface-bright: #262B3D;
+  --color-dark-surface-container-lowest: #05060A;
+  --color-dark-surface-container-low: #111522;
+  --color-dark-surface-container: #161B2B;
+  --color-dark-surface-container-high: #1D2336;
+  --color-dark-surface-container-highest: #262D42;
+  --color-dark-on-surface: #E8EAF4;
+  --color-dark-surface-variant: #2B3042;
+  --color-dark-on-surface-variant: #B4BAD0;
+  --color-dark-outline: #6E7690;
+  --color-dark-outline-variant: #262C40;
+  --color-dark-inverse-surface: #E3E1EC;
+  --color-dark-inverse-on-surface: #1A1B23;
+  --color-dark-inverse-primary: #0058CA;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-title: "Space Grotesk", sans-serif;
+  --font-body: "Ubuntu", sans-serif;
+  --font-label: "Space Grotesk", sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  --text-display-lg: 48px;
+  --text-display-lg--line-height: 54px;
+  --text-display-lg--letter-spacing: -0.75px;
+  --text-display-lg--font-weight: 700;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.5px;
+  --text-display-lg-mobile--font-weight: 700;
+
+  --text-headline-lg: 30px;
+  --text-headline-lg--line-height: 36px;
+  --text-headline-lg--letter-spacing: -0.4px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 22px;
+  --text-headline-md--line-height: 28px;
+  --text-headline-md--letter-spacing: -0.2px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 18px;
+  --text-title-lg--line-height: 24px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 15px;
+  --text-title-md--line-height: 20px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 16px;
+  --text-body-sm--letter-spacing: 0.1px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 13px;
+  --text-label-lg--line-height: 18px;
+  --text-label-lg--letter-spacing: 0.3px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.3px;
+  --text-label-md--font-weight: 500;
+
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.4px;
+  --text-label-sm--font-weight: 700;
+
+  --text-mono-md: 13px;
+  --text-mono-md--line-height: 18px;
+  --text-mono-md--font-weight: 400;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --ease-state-change: ease-out;
+  --duration-state-change: 100ms;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.led-cell {
+  transition: transform 80ms ease-out, box-shadow 80ms ease-out, background-color 80ms ease-out;
+  cursor: crosshair;
+}
+
+.led-cell:hover {
+  transform: scale(1.12);
+  z-index: 2;
+}

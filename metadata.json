@@ -1,0 +1,6 @@
+{
+  "name": "LED Pixel Pattern Studio",
+  "description": "Program, preview, and compare custom LED pixel patterns across 19 calibrated hardware dimensions with Square, Radial, and 3/4 Arc projections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

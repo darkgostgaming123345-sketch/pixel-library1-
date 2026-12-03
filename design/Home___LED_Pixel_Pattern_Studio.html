@@ -1,0 +1,473 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — LED Pixel Pattern Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="343942246392ad54===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'led-blue': '#1A75FF',
+        'led-red': '#FF1E2D',
+        'led-green': '#00E640',
+        'led-white': '#FFFFFF',
+        'led-cyan': '#00E5FF',
+        'led-orange': '#FF7A2F',
+        'led-purple': '#A855F7',
+        'led-off': '#161A28',
+        'led-off-border': '#3D2630',
+        'success': '#00E640',
+        'warning': '#FF7A2F',
+        'light-primary': '#0056C5',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#006DF6',
+        'light-on-primary-container': '#FEFCFF',
+        'light-secondary': '#006875',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#00E3FD',
+        'light-on-secondary-container': '#00616D',
+        'light-tertiary': '#8127CF',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#9C48EA',
+        'light-on-tertiary-container': '#FFFBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF8FF',
+        'light-on-background': '#1A1B23',
+        'light-surface': '#FBF8FF',
+        'light-surface-dim': '#DAD9E4',
+        'light-surface-bright': '#FBF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F2FD',
+        'light-surface-container': '#EEEDF8',
+        'light-surface-container-high': '#E8E7F2',
+        'light-surface-container-highest': '#E3E1EC',
+        'light-on-surface': '#1A1B23',
+        'light-surface-variant': '#DEE2F4',
+        'light-on-surface-variant': '#424655',
+        'light-outline': '#727786',
+        'light-outline-variant': '#C2C6D7',
+        'light-inverse-surface': '#2F3038',
+        'light-inverse-on-surface': '#F1EFFA',
+        'light-inverse-primary': '#B0C6FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B0C6FF',
+        'dark-on-primary': '#002D6E',
+        'dark-primary-container': '#1A75FF',
+        'dark-on-primary-container': '#111111',
+        'dark-secondary': '#00E5FF',
+        'dark-on-secondary': '#00363D',
+        'dark-secondary-container': '#004F58',
+        'dark-on-secondary-container': '#9CF0FF',
+        'dark-tertiary': '#DDB7FF',
+        'dark-on-tertiary': '#490080',
+        'dark-tertiary-container': '#A855F7',
+        'dark-on-tertiary-container': '#171717',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#080910',
+        'dark-on-background': '#E3E1EC',
+        'dark-surface': '#080910',
+        'dark-surface-dim': '#06070C',
+        'dark-surface-bright': '#262B3D',
+        'dark-surface-container-lowest': '#05060A',
+        'dark-surface-container-low': '#111522',
+        'dark-surface-container': '#161B2B',
+        'dark-surface-container-high': '#1D2336',
+        'dark-surface-container-highest': '#262D42',
+        'dark-on-surface': '#E8EAF4',
+        'dark-surface-variant': '#2B3042',
+        'dark-on-surface-variant': '#B4BAD0',
+        'dark-outline': '#6E7690',
+        'dark-outline-variant': '#262C40',
+        'dark-inverse-surface': '#E3E1EC',
+        'dark-inverse-on-surface': '#1A1B23',
+        'dark-inverse-primary': '#0058CA',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Ubuntu"', 'sans-serif'],
+        'label': ['"Space Grotesk"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=Ubuntu:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Shared Navigation Shell -->
+  <header class="sticky top-0 z-40 bg-dark-surface-container-lowest border-b border-dark-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-md">
+      <a href="../home/Home.html" class="flex items-center gap-gutter-sm shrink-0">
+        <div class="grid grid-cols-2 gap-0.5 p-1 rounded-sm bg-dark-surface-container border border-dark-outline-variant" aria-hidden="true">
+          <span class="w-2 h-2 rounded-full bg-led-blue"></span>
+          <span class="w-2 h-2 rounded-full bg-led-red"></span>
+          <span class="w-2 h-2 rounded-full bg-led-green"></span>
+          <span class="w-2 h-2 rounded-full bg-led-white"></span>
+        </div>
+        <span class="font-headline text-title-md text-dark-on-surface tracking-tight" data-design-text-token="title-md">LED PIXEL STUDIO</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-xs">
+        <a href="../home/Home.html" aria-current="page" class="px-gutter-sm py-gutter-xs rounded text-label-lg font-label bg-dark-surface-container-high text-dark-secondary border border-dark-secondary">
+          <span data-design-text-token="label-lg">HOME</span>
+        </a>
+        <a href="../pixel-designer/PixelDesigner.html" class="px-gutter-sm py-gutter-xs rounded text-label-lg font-label text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">PIXEL DESIGNER</span>
+        </a>
+        <a href="../led-sizes/LedSizes.html" class="px-gutter-sm py-gutter-xs rounded text-label-lg font-label text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">LED SIZES</span>
+        </a>
+        <a href="../pattern-gallery/PatternGallery.html" class="px-gutter-sm py-gutter-xs rounded text-label-lg font-label text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">PATTERN GALLERY</span>
+        </a>
+        <a href="../video-gallery/VideoGallery.html" class="px-gutter-sm py-gutter-xs rounded text-label-lg font-label text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">VIDEO GALLERY</span>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <a href="../admin-dashboard/AdminDashboard.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-dark-surface-container-low text-dark-on-surface border border-dark-outline-variant font-label text-label-md hover:border-dark-secondary hover:text-dark-secondary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
+          <span data-design-text-token="label-md">ADMIN LOGIN</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-dark-outline-variant bg-dark-surface-container-low px-gutter-md py-gutter-sm">
+      <nav aria-label="Mobile" class="flex flex-col gap-gutter-xs">
+        <a href="../home/Home.html" class="px-gutter-sm py-gutter-xs rounded text-label-md font-label text-dark-secondary bg-dark-surface-container-high">HOME</a>
+        <a href="../pixel-designer/PixelDesigner.html" class="px-gutter-sm py-gutter-xs rounded text-label-md font-label text-dark-on-surface-variant">PIXEL DESIGNER</a>
+        <a href="../led-sizes/LedSizes.html" class="px-gutter-sm py-gutter-xs rounded text-label-md font-label text-dark-on-surface-variant">LED SIZES</a>
+        <a href="../pattern-gallery/PatternGallery.html" class="px-gutter-sm py-gutter-xs rounded text-label-md font-label text-dark-on-surface-variant">PATTERN GALLERY</a>
+        <a href="../video-gallery/VideoGallery.html" class="px-gutter-sm py-gutter-xs rounded text-label-md font-label text-dark-on-surface-variant">VIDEO GALLERY</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-page-margin py-gutter-xl flex flex-col gap-section">
+
+    <!-- Hero Section -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+      <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+        <span class="inline-flex w-fit items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-low border border-dark-outline-variant font-mono text-label-sm text-dark-secondary" data-design-text-token="label-sm">19 LED MATRIX PROFILES · WS2811 &amp; BORDER READY</span>
+        <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance" data-design-text-token="display-lg">LED Pixel Pattern Studio</h1>
+        <p class="text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+          Program, preview, and compare custom LED pixel patterns across 19 calibrated hardware dimensions. Inspect Square grids, Radial rings, and 3/4 Arc projections side by side before deploying to controllers.
+        </p>
+        <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+          <a href="../pixel-designer/PixelDesigner.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-secondary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">tune</span>
+            <span data-design-text-token="label-lg">Open Designer</span>
+          </a>
+          <a href="../pattern-gallery/PatternGallery.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-label text-label-lg hover:border-dark-secondary hover:text-dark-secondary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">grid_view</span>
+            <span data-design-text-token="label-lg">Explore Patterns</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero LED Pixel Artwork (Square + Radial Live Preview) -->
+      <div class="lg:col-span-6 bg-dark-surface-container-low border border-dark-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-xs">
+          <span class="font-mono text-label-md text-led-green" data-design-text-token="label-md">LIVE STUDIO PREVIEW · 2 FEET (12x31)</span>
+          <span class="font-mono text-label-sm text-dark-secondary" data-design-text-token="label-sm">SQUARE + 3/4 ARC</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-center">
+          <div class="bg-dark-surface-container-lowest border border-dark-outline-variant rounded p-gutter-sm flex items-center justify-center">
+            <canvas id="hero-square-canvas" width="280" height="170" class="w-full h-auto"></canvas>
+          </div>
+          <div class="bg-dark-surface-container-lowest border border-dark-outline-variant rounded p-gutter-sm flex items-center justify-center">
+            <canvas id="hero-arc-canvas" width="220" height="170" class="w-full h-auto"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured LED Patterns -->
+    <section class="flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-headline text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">Featured LED Patterns</h2>
+          <p class="text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Curated matrix compositions calibrated for multi-mode projection.</p>
+        </div>
+        <a href="../pattern-gallery/PatternGallery.html" class="font-label text-label-lg text-dark-secondary hover:underline" data-design-text-token="label-lg">View All Patterns</a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-md">
+          <div class="bg-dark-surface-container-lowest border border-dark-outline-variant rounded p-gutter-sm flex items-center justify-center">
+            <canvas class="featured-canvas w-full h-auto" data-variant="chevron" width="320" height="140"></canvas>
+          </div>
+          <div class="flex flex-col gap-gutter-xs flex-1">
+            <h3 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Aurora Chevron Wave</h3>
+            <p class="font-mono text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">2 feet · 12x31 · 372 LEDs</p>
+          </div>
+          <footer class="pt-gutter-xs border-t border-dark-outline-variant flex items-center justify-between">
+            <span class="font-mono text-label-sm text-dark-secondary" data-design-text-token="label-sm">SQUARE / RADIAL</span>
+            <a href="../public-viewer/PublicPatternViewer.html" class="px-gutter-md py-gutter-xs rounded bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-label text-label-md hover:border-dark-secondary hover:text-dark-secondary">View Pattern</a>
+          </footer>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-md">
+          <div class="bg-dark-surface-container-lowest border border-dark-outline-variant rounded p-gutter-sm flex items-center justify-center">
+            <canvas class="featured-canvas w-full h-auto" data-variant="radial" width="320" height="140"></canvas>
+          </div>
+          <div class="flex flex-col gap-gutter-xs flex-1">
+            <h3 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Solaris Starburst Ring</h3>
+            <p class="font-mono text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">3 feet · 20x37 · 740 LEDs</p>
+          </div>
+          <footer class="pt-gutter-xs border-t border-dark-outline-variant flex items-center justify-between">
+            <span class="font-mono text-label-sm text-led-cyan" data-design-text-token="label-sm">RADIAL / 3/4 ARC</span>
+            <a href="../public-viewer/PublicPatternViewer.html" class="px-gutter-md py-gutter-xs rounded bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-label text-label-md hover:border-dark-secondary hover:text-dark-secondary">View Pattern</a>
+          </footer>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-md">
+          <div class="bg-dark-surface-container-lowest border border-dark-outline-variant rounded p-gutter-sm flex items-center justify-center">
+            <canvas class="featured-canvas w-full h-auto" data-variant="border" width="320" height="140"></canvas>
+          </div>
+          <div class="flex flex-col gap-gutter-xs flex-1">
+            <h3 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Emerald Lattice Pulse</h3>
+            <p class="font-mono text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">5 feet - 26x61 (7x121 Border)</p>
+          </div>
+          <footer class="pt-gutter-xs border-t border-dark-outline-variant flex items-center justify-between">
+            <span class="font-mono text-label-sm text-led-purple" data-design-text-token="label-sm">ALL 3 MODES</span>
+            <a href="../public-viewer/PublicPatternViewer.html" class="px-gutter-md py-gutter-xs rounded bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-label text-label-md hover:border-dark-secondary hover:text-dark-secondary">View Pattern</a>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- Available LED Sizes Summary -->
+    <section class="bg-dark-surface-container-low border border-dark-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+        <div>
+          <h2 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Available LED Sizes</h2>
+          <p class="text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">From compact 6-inch (5x15) panels up to 6-foot (30x71) border-framed installations.</p>
+        </div>
+        <a href="../led-sizes/LedSizes.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-dark-surface-container-high border border-dark-outline-variant font-label text-label-md text-dark-on-surface hover:border-dark-secondary hover:text-dark-secondary">
+          <span data-design-text-token="label-md">Inspect All 19 Sizes</span>
+        </a>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-gutter-sm">
+        <div class="p-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant font-mono text-label-sm text-dark-on-surface">6 inch - 5x15</div>
+        <div class="p-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant font-mono text-label-sm text-dark-on-surface">1 feet - 6x19</div>
+        <div class="p-gutter-sm rounded bg-dark-surface-container border border-dark-secondary font-mono text-label-sm text-dark-secondary">2 feet - 12x31</div>
+        <div class="p-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant font-mono text-label-sm text-dark-on-surface">4 feet - 24x41</div>
+        <div class="p-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant font-mono text-label-sm text-dark-on-surface">6 feet - 30x71</div>
+      </div>
+    </section>
+
+    <!-- Latest Videos -->
+    <section class="flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between gap-gutter-md">
+        <h2 class="font-headline text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">Latest Hardware Demos</h2>
+        <a href="../video-gallery/VideoGallery.html" class="font-label text-label-lg text-dark-secondary hover:underline" data-design-text-token="label-lg">Open Video Gallery</a>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+        <article class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md">
+          <div class="w-32 h-20 rounded bg-dark-surface-container-lowest border border-dark-outline-variant flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-lg text-dark-secondary" aria-hidden="true">play_circle</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm text-led-cyan" data-design-text-token="label-sm">WS2811 CALIBRATION</span>
+            <h3 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Mapping 12x31 Square Grids to 3/4 Arc Controllers</h3>
+            <p class="text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Live bench test showing real-time polar coordinate output.</p>
+          </div>
+        </article>
+        <article class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-md">
+          <div class="w-32 h-20 rounded bg-dark-surface-container-lowest border border-dark-outline-variant flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-lg text-dark-secondary" aria-hidden="true">play_circle</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm text-led-purple" data-design-text-token="label-sm">BORDER MATRIX</span>
+            <h3 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">6 Feet 30x71 (7x141 Border) Festival Stage Test</h3>
+            <p class="text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">High-brightness electric blue and red wave sequences.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="border-t border-dark-outline-variant bg-dark-surface-container-lowest mt-auto">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-lg flex flex-col md:flex-row items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">LED PIXEL STUDIO</span>
+        <span class="text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">19 calibrated LED hardware profiles</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-md text-body-sm text-dark-on-surface-variant">
+        <a href="../home/Home.html" class="hover:text-dark-on-surface">Home</a>
+        <a href="../pixel-designer/PixelDesigner.html" class="hover:text-dark-on-surface">Pixel Designer</a>
+        <a href="../led-sizes/LedSizes.html" class="hover:text-dark-on-surface">LED Sizes</a>
+        <a href="../pattern-gallery/PatternGallery.html" class="hover:text-dark-on-surface">Pattern Gallery</a>
+        <a href="../video-gallery/VideoGallery.html" class="hover:text-dark-on-surface">Video Gallery</a>
+      </div>
+      <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">© 2026 LED PIXEL PATTERN STUDIO</span>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+      }
+
+      const COLORS = ['#1A75FF', '#FF1E2D', '#00E640', '#FFFFFF'];
+
+      function drawMatrix(canvas, rows, cols, variant) {
+        const ctx = canvas.getContext('2d');
+        const w = canvas.width, h = canvas.height;
+        ctx.fillStyle = '#05060A';
+        ctx.fillRect(0, 0, w, h);
+        const step = Math.min((w - 16) / cols, (h - 16) / rows);
+        const size = Math.max(2, step - 1.5);
+        const sx = (w - cols * step) / 2;
+        const sy = (h - rows * step) / 2;
+
+        for (let r = 0; r < rows; r++) {
+          for (let c = 0; c < cols; c++) {
+            let color = null;
+            if (variant === 'chevron' || variant === 'hero') {
+              const m = c % 8;
+              if (r < 4) color = (Math.abs(r - Math.abs(m - 3.5)) < 0.8) ? '#FFFFFF' : '#1A75FF';
+              else if (r < 8) color = ((Math.floor(c / 8) % 2 === 0) ? (r === 5 + (c % 3) ? '#00E640' : null) : (r === 5 + (c % 3) ? '#FF1E2D' : null));
+              else if ((c + r) % 3 === 0) color = '#FFFFFF';
+            } else if (variant === 'border') {
+              if (r === 0 || r === rows - 1 || c === 0 || c === cols - 1) color = '#00E640';
+              else if ((r + c) % 4 === 0) color = '#1A75FF';
+              else if ((r - c + 20) % 5 === 0) color = '#FF1E2D';
+            }
+            const x = sx + c * step, y = sy + r * step;
+            if (color) {
+              ctx.shadowColor = color;
+              ctx.shadowBlur = 6;
+              ctx.fillStyle = color;
+              ctx.fillRect(x, y, size, size);
+              ctx.shadowBlur = 0;
+            } else {
+              ctx.strokeStyle = '#3D2630';
+              ctx.strokeRect(x, y, size, size);
+            }
+          }
+        }
+      }
+
+      function drawArc(canvas, startDeg, sweepDeg) {
+        const ctx = canvas.getContext('2d');
+        const w = canvas.width, h = canvas.height;
+        ctx.fillStyle = '#05060A';
+        ctx.fillRect(0, 0, w, h);
+        const cx = w / 2, cy = h * 0.56;
+        const rows = 10, cols = 25;
+        for (let r = 0; r < rows; r++) {
+          const radDist = 16 + r * 6.5;
+          for (let c = 0; c < cols; c++) {
+            const a = ((startDeg + (c / (cols - 1)) * sweepDeg) * Math.PI) / 180;
+            const x = cx + Math.cos(a) * radDist;
+            const y = cy + Math.sin(a) * radDist;
+            const lit = (r < 3) ? '#FFFFFF' : (r === 5 && c % 2 === 0) ? '#00E640' : (r === 6 && c % 3 === 0) ? '#FF1E2D' : (r > 6) ? '#1A75FF' : null;
+            if (lit) {
+              ctx.shadowColor = lit;
+              ctx.shadowBlur = 5;
+              ctx.fillStyle = lit;
+              ctx.beginPath();
+              ctx.arc(x, y, 2.2, 0, Math.PI * 2);
+              ctx.fill();
+              ctx.shadowBlur = 0;
+            } else {
+              ctx.fillStyle = '#252938';
+              ctx.beginPath();
+              ctx.arc(x, y, 1.5, 0, Math.PI * 2);
+              ctx.fill();
+            }
+          }
+        }
+      }
+
+      drawMatrix(document.getElementById('hero-square-canvas'), 12, 31, 'hero');
+      drawArc(document.getElementById('hero-arc-canvas'), 135, 270);
+
+      document.querySelectorAll('.featured-canvas').forEach(c => {
+        const v = c.dataset.variant;
+        if (v === 'radial') drawArc(c, -90, 360);
+        else drawMatrix(c, 12, 31, v);
+      });
+    })();
+  </script>
+
+
+</body></html>
